@@ -1,0 +1,42 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+.controls {
+  margin: 10px;
+}
+
+#visualizer {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 400px;
+  margin: 20px;
+}
+
+.bar {
+  width: 8px;
+  margin: 1px;
+  background: cyan;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(25, 20px);
+  justify-content: center;
+}
+
+.cell {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #222;
+}
+
+.wall { background: black; }
+.start { background: green; }
+.end { background: red; }
+.visited { background: lightblue; }
+.path { background: royalblue; }
